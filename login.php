@@ -18,6 +18,53 @@
     />
   </head>
   <body class="bg-danger-subtle"> 
+    <nav class="navbar navbar-expand-lg bg-body-tertiary sticky-top">
+      <div class="container">
+        <a class="navbar-brand" href="#">BMC</a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarSupportedContent"
+          aria-controls="navbarSupportedContent"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+          <ul class="navbar-nav ms-auto mb-2 mb-lg-0 text-dark">
+            <li class="nav-item">
+              <a class="nav-link" href="index.html#hero">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="index.html#article">Article</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="index.html#gallery">Gallery</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="index.html#schedule">Schedule</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="index.html#profile">Profile</a>
+            </li>
+             <li class="nav-item">
+              <a class="nav-link" href="login.php">Login</a>
+            </li>
+          </ul>
+          <!-- Tombol Dark & Light -->
+          <div class="d-flex gap-2 ms-lg-3 mb-2 mb-lg-0">
+            <button id="btn-dark" class="btn btn-dark" type="button" title="Dark">
+              <i class="bi bi-moon-stars-fill"></i>
+            </button>
+            <button id="btn-light" class="btn btn-danger" type="button" title="Light">
+              <i class="bi bi-brightness-high"></i>
+            </button>
+          </div>
+        </div>
+      </div>
+    </nav>
 
    <div class="container mt-5 pt-5">
      <div class="row">
