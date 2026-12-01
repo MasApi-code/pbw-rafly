@@ -1,0 +1,495 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>BMC</title>
+    <link rel="icon" href="img/Vintage Mechanical Motor Club Badge.png" />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+    <style>
+      /* Agar teks .text-dark (menu & ikon footer) tetap terbaca di dark mode */
+      [data-bs-theme="dark"] .text-dark {
+        color: #f8f9fa !important;
+      }
+      [data-bs-theme="dark"] .navbar-nav .nav-link {
+        color: #dee2e6;
+      }
+    </style>
+  </head>
+  <body>
+    <!-- NAVBAR START -->
+    <nav class="navbar navbar-expand-lg bg-body-tertiary sticky-top">
+      <div class="container">
+        <a class="navbar-brand" href="#">BMC</a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarSupportedContent"
+          aria-controls="navbarSupportedContent"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+          <ul class="navbar-nav ms-auto mb-2 mb-lg-0 text-dark">
+            <li class="nav-item">
+              <a class="nav-link" href="hero">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#article">Article</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#gallery">Gallery</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#schedule">Schedule</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#profile">Profile</a>
+            </li>
+             <li class="nav-item">
+              <a class="nav-link" href="login.php">Login</a>
+            </li>
+          </ul>
+          <!-- Tombol Dark & Light -->
+          <div class="d-flex gap-2 ms-lg-3 mb-2 mb-lg-0">
+            <button id="btn-dark" class="btn btn-dark" type="button" title="Dark">
+              <i class="bi bi-moon-stars-fill"></i>
+            </button>
+            <button id="btn-light" class="btn btn-danger" type="button" title="Light">
+              <i class="bi bi-brightness-high"></i>
+            </button>
+          </div>
+        </div>
+      </div>
+    </nav>
+    <!-- NAVBAR END -->
+
+    <!-- HERO START -->
+    <section id="hero" class="text-center p-5 bg-dark-subtle text-sm-start">
+      <div class="container">
+        <div class="d-sm-flex flex-sm-row-reverse align-items-center">
+          <img
+            src="img/Vintage Mechanical Motor Club Badge.png"
+            class="img-fluid"
+            width="300"
+            alt="BMC Badge"
+          />
+          <div>
+            <h1 class="fw-bold display-4">Live the Passion</h1>
+            <h4 class="lead display-6">
+              Mencari dan menghidupkan kembali pesona mobil tua legendaris untuk para pencinta sejati.
+            </h4>
+            <span id="tanggal"></span>
+            <span id="jam"></span>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- HERO END -->
+
+    <!-- ARTICLE START -->
+    <section id="article" class="text-center p-5">
+      <div class="container">
+        <h1 class="fw-bold display-4 pb-3">article</h1>
+        <div class="row row-cols-1 row-cols-md-3 g-4 justify-content-center">
+          <div class="col">
+            <div class="card h-100">
+              <img src="img/foto 01.jpeg" class="card-img-top" alt="..." />
+              <div class="card-body">
+                <h5 class="card-title">The Art of Trust & Legacy</h5>
+                <p class="card-text">
+                  Sebuah kesepakatan bukan sekadar transaksi, melainkan awal dari ikatan sejarah. Di Blantik Motor Clasik, setiap jabat tangan menyatukan kepercayaan antara pencinta dan penjaga warisan otomotif sejati.
+                </p>
+              </div>
+              <div class="card-footer">
+                <small class="text-body-secondary">Last updated 3 mins ago</small>
+              </div>
+            </div>
+          </div>
+
+          <div class="col">
+            <div class="card h-100">
+              <img src="img/foto 02.jpeg" class="card-img-top" alt="..." />
+              <div class="card-body">
+                <h5 class="card-title">Timeless Elegance</h5>
+                <p class="card-text">
+                  Berdiri berdampingan dengan legenda hidup. Willys Jeep klasik ini memancarkan karakter tangguh, otentisitas tinggi, dan estetika masa lampau yang tak pernah lekang oleh waktu.
+                </p>
+              </div>
+              <div class="card-footer">
+                <small class="text-body-secondary">Last updated 3 mins ago</small>
+              </div>
+            </div>
+          </div>
+
+          <div class="col">
+            <div class="card h-100">
+              <img src="img/foto 03.jpeg" class="card-img-top" alt="..." />
+              <div class="card-body">
+                <h5 class="card-title">Bold & Majestic</h5>
+                <p class="card-text">
+                  Garang di medan berat, berwibawa di jalanan. Mahakarya kendaraan klasik modern ini diciptakan khusus untuk membakar semangat dan menemani jiwa petualang sejati.
+                </p>
+              </div>
+              <div class="card-footer">
+                <small class="text-body-secondary">Last updated 3 mins ago</small>
+              </div>
+            </div>
+          </div>
+
+          <div class="col">
+            <div class="card h-100">
+              <img src="img/foto 04.jpeg" class="card-img-top" alt="..." />
+              <div class="card-body">
+                <h5 class="card-title">The Rebirth of a Legend: Di Balik Restorasi Jeep Willys Original</h5>
+                <p class="card-text">
+                  Sedang dalam tahap pengerjaan: Restorasi total unit Jeep Willys original. Fokus utama saat ini adalah pembersihan sasis dan perbaikan bodi dari sisa-sisa waktu. Semua komponen diupayakan menggunakan parts original atau NOS (New Old Stock) untuk menjaga nilai sejarahnya. Sebuah tantangan yang memuaskan bagi pencinta mobil antik.
+                </p>
+              </div>
+              <div class="card-footer">
+                <small class="text-body-secondary">Last updated 3 mins ago</small>
+              </div>
+            </div>
+          </div>
+
+          <div class="col">
+            <div class="card h-100">
+              <img src="img/foto 05.jpeg" class="card-img-top" alt="..." />
+              <div class="card-body">
+                <h5 class="card-title">Sentuhan Ulang Sang Replika</h5>
+                <p class="card-text">
+                  Restorasi bukan hanya milik unit orisinal. Memperbaiki dan merawat kembali Jeep Willys custom atau replika ini menuntut ketelatenan tersendiri agar karakter dan jiwa klasiknya kembali hidup sempurna. Setiap detail digarap serius di garasi demi hasil yang maksimal.
+                </p>
+              </div>
+              <div class="card-footer">
+                <small class="text-body-secondary">Last updated 3 mins ago</small>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- ARTICLE END -->
+
+    <!-- GALLERY START -->
+    <section id="gallery" class="text-center p-5 bg-dark-subtle">
+      <div class="container">
+        <h1 class="fw-bold display-4 pb-3">gallery</h1>
+        <div id="carouselExample" class="carousel slide">
+          <div class="carousel-inner">
+            <div class="carousel-item active">
+              <img src="img/Classic Off-Road Motor Club Collage.png" class="d-block w-100" alt=" " />
+            </div>
+            <div class="carousel-item">
+              <img src="img/g1.jpeg" class="d-block w-100" alt="..." />
+            </div>
+            <div class="carousel-item">
+              <img src="img/g2.jpeg" class="d-block w-100" alt="..." />
+            </div>
+            <div class="carousel-item">
+              <img src="img/g3.jpeg" class="d-block w-100" alt="..." />
+            </div>
+            <div class="carousel-item">
+              <img src="img/g4.jpeg" class="d-block w-100" alt="..." />
+            </div>
+          </div>
+          <button class="carousel-control-prev" type="button" data-bs-target="#carouselExample" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Previous</span>
+          </button>
+          <button class="carousel-control-next" type="button" data-bs-target="#carouselExample" data-bs-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Next</span>
+          </button>
+        </div>
+      </div>
+    </section>
+    <!-- GALLERY END -->
+
+    <!-- SCHEDULE START -->
+    <section id="schedule" class="text-center p-5">
+      <div class="container">
+        <h1 class="fw-bold display-4 pb-3">JADWAL KULIAH MAHASISWA</h1>
+        <div class="row row-cols-1 row-cols-md-4 g-4">
+          <div class="col">
+            <div class="card border-primary h-100">
+              <div class="card-header bg-primary">
+                <small class="text-light">SENIN</small>
+              </div>
+              <div class="card-body">
+                <h5 class="card-title">09.30-12.00</h5>
+                <p class="card-text">PENAMBANGAN DATA<br />Online</p>
+                <h5 class="card-title">14.10-15.50</h5>
+                <p class="card-text">PENDIDIKAN KEWARGANEGARAAN<br />Online</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col">
+            <div class="card border-success h-100">
+              <div class="card-header bg-success">
+                <small class="text-light">SELASA</small>
+              </div>
+              <div class="card-body">
+                <h5 class="card-title">12.30-14.10</h5>
+                <p class="card-text">BASIS DATA<br />D.3M</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col">
+            <div class="card border-danger h-100">
+              <div class="card-header bg-danger">
+                <small class="text-light">RABU</small>
+              </div>
+              <div class="card-body">
+                <h5 class="card-title">09.30-12.00</h5>
+                <p class="card-text">LOGIKA INFORMATIKA<br />H.3.1</p>
+                <h5 class="card-title">14.10-15.50</h5>
+                <p class="card-text">PEMROGRAMAN BERBASIS WEB<br />D.2.K</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col">
+            <div class="card border-warning h-100">
+              <div class="card-header bg-warning">
+                <small class="text-light">KAMIS</small>
+              </div>
+              <div class="card-body">
+                <h5 class="card-title">09.30-12.00</h5>
+                <p class="card-text">SISTEM OPERASI<br />H.3.2</p>
+                <h5 class="card-title">12.30-15.00</h5>
+                <p class="card-text">PROBABILITAS DAN STATISTIK<br />H.4.2</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col">
+            <div class="card border-info h-100">
+              <div class="card-header bg-info">
+                <small class="text-light">JUMAT</small>
+              </div>
+              <div class="card-body">
+                <h5 class="card-title">08.40-10.20</h5>
+                <p class="card-text">BASIS DATA<br />H.5.6</p>
+                <h5 class="card-title">12.30-15.00</h5>
+                <p class="card-text">REKAYASA PERANGKAT LUNAK<br />H.4.10</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col">
+            <div class="card border-secondary h-100">
+              <div class="card-header bg-secondary">
+                <small class="text-light">SABTU</small>
+              </div>
+              <div class="card-body">
+                <h5 class="card-title"></h5>
+                <p class="card-text">TIDAK JADWAL</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col">
+            <div class="card border-dark h-100">
+              <div class="card-header bg-dark">
+                <small class="text-light">MINGGU</small>
+              </div>
+              <div class="card-body">
+                <h5 class="card-title"></h5>
+                <p class="card-text">TIDAK JADWAL</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- SCHEDULE END -->
+
+    <!-- PROFILE START -->
+    <section id="profile" class="text-center p-5">
+      <div class="container">
+        <h1 class="fw-bold display-4 pb-3">Profil</h1>
+        <div class="row align-items-center justify-content-center g-4">
+          <div class="col-12 col-md-4 text-center">
+            <img
+              src="img/Profile.jpeg"
+              class="rounded-circle img-fluid border border-4 border-white shadow profile-photo"
+              alt="Rafly Ananda Yudistira Pratama"
+            />
+          </div>
+          <div class="card shadow-sm card-hover col-12 col-md-8 col-lg-7">
+            <div class="card-body">
+              <h5 class="card-title fw-bold mb-0">Rafly Ananda Yudistira Pratama</h5>
+              <p class="card-subtitle text-body-secondary mb-3"><small>Mahasiswa Teknik Informatika</small></p>
+
+              <div class="container-fluid px-0">
+                <!-- NIM -->
+                <div class="row mb-2">
+                  <div class="col-4 fw-semibold text-nowrap text-start">
+                    <i class="bi bi-person-badge me-1"></i>NIM
+                  </div>
+                  <div class="col-8 d-flex text-start">
+                    <span class="me-2">:</span>
+                    <span class="text-break">A11.2025.16580</span>
+                  </div>
+                </div>
+
+                <!-- Program Studi -->
+                <div class="row mb-2">
+                  <div class="col-4 fw-semibold text-nowrap text-start">
+                    <i class="bi bi-mortarboard me-1"></i>Program Studi
+                  </div>
+                  <div class="col-8 d-flex text-start">
+                    <span class="me-2">:</span>
+                    <span>Teknik Informatika</span>
+                  </div>
+                </div>
+
+                <!-- Email -->
+                <div class="row mb-2">
+                  <div class="col-4 fw-semibold text-nowrap text-start">
+                    <i class="bi bi-envelope me-1"></i>Email
+                  </div>
+                  <div class="col-8 d-flex text-start">
+                    <span class="me-2">:</span>
+                    <span class="text-break">11202516580@mhs.dinus.ac.id</span>
+                  </div>
+                </div>
+
+                <!-- Telepon -->
+                <div class="row mb-2">
+                  <div class="col-4 fw-semibold text-nowrap text-start">
+                    <i class="bi bi-telephone me-1"></i>Telepon
+                  </div>
+                  <div class="col-8 d-flex text-start">
+                    <span class="me-2">:</span>
+                    <span>082157715537</span>
+                  </div>
+                </div>
+
+                <!-- Alamat -->
+                <div class="row mb-0">
+                  <div class="col-4 fw-semibold text-nowrap text-start">
+                    <i class="bi bi-geo-alt me-1"></i>Alamat
+                  </div>
+                  <div class="col-8 d-flex text-start">
+                    <span class="me-2">:</span>
+                    <span>BANDAR</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- PROFILE END -->
+
+    <!-- TOMBOL SCROLL TO TOP -->
+    <button
+      id="backToTop"
+      class="btn btn-danger rounded-circle position-fixed bottom-0 end-0 m-3 d-none"
+    >
+      <i class="bi bi-arrow-up" title="Back to Top"></i>
+    </button>
+
+    <!-- FOOTER START -->
+    <footer class="text-center p-5">
+      <div>
+        <a href="https://www.instagram.com/blanthik_motor_clasik"><i class="bi bi-instagram h2 p-2 text-dark"></i></a>
+        <a href="#"><i class="bi bi-twitter h2 p-2 text-dark"></i></a>
+        <a href="#"><i class="bi bi-whatsapp h2 p-2 text-dark"></i></a>
+      </div>
+      <div>BLANTIK MOTOR CLASIK</div>
+    </footer>
+    <!-- FOOTER END -->
+
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+      crossorigin="anonymous"
+    ></script>
+
+    <!-- JAVASCRIPT: TANGGAL & JAM -->
+    <script type="text/javascript">
+      function tampilWaktu() {
+        const waktu = new Date();
+
+        const tanggal = waktu.getDate();
+        const bulan = waktu.getMonth();
+        const tahun = waktu.getFullYear();
+        const jam = waktu.getHours();
+        const menit = waktu.getMinutes();
+        const detik = waktu.getSeconds();
+
+        const arrBulan = ["1", "2", "3", "4", "5", "6", "7", "8", "9", "10", "11", "12"];
+
+        const tanggal_full = tanggal + "/" + arrBulan[bulan] + "/" + tahun;
+        const jam_full = jam + ":" + menit + ":" + detik;
+
+        document.getElementById("tanggal").innerHTML = tanggal_full;
+        document.getElementById("jam").innerHTML = jam_full;
+      }
+
+      tampilWaktu();
+      setInterval(tampilWaktu, 1000);
+    </script>
+
+    <!-- JAVASCRIPT: SCROLL TO TOP -->
+    <script type="text/javascript">
+      const backToTop = document.getElementById("backToTop");
+
+      window.addEventListener("scroll", function () {
+        if (window.scrollY > 300) {
+          backToTop.classList.remove("d-none");
+          backToTop.classList.add("d-block");
+        } else {
+          backToTop.classList.remove("d-block");
+          backToTop.classList.add("d-none");
+        }
+      });
+
+      backToTop.addEventListener("click", function () {
+        window.scrollTo({ top: 0, behavior: "smooth" });
+      });
+    </script>
+
+    <!-- JAVASCRIPT: DARK / LIGHT MODE -->
+    <script type="text/javascript">
+      function setTheme(theme) {
+        document.documentElement.setAttribute("data-bs-theme", theme);
+        try {
+          localStorage.setItem("theme", theme);
+        } catch (e) {}
+      }
+
+      document.getElementById("btn-dark").addEventListener("click", function () {
+        setTheme("dark");
+      });
+
+      document.getElementById("btn-light").addEventListener("click", function () {
+        setTheme("light");
+      });
+
+      let saved = "light";
+      try {
+        saved = localStorage.getItem("theme") || "light";
+      } catch (e) {}
+      setTheme(saved);
+    </script>
+  </body>
+</html>
